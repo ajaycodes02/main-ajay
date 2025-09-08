@@ -10,6 +10,8 @@ import { FaHome } from "react-icons/fa";
 import { LuCircleUser, LuContact } from "react-icons/lu";
 import { IoBagHandleOutline } from "react-icons/io5";
 
+
+
 export const skillsData = [
   {
     title: "Frontend",
